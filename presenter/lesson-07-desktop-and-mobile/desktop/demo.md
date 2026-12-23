@@ -1,4 +1,4 @@
-# Lesson 7 demo: twelve files, one answer
+# Way 2, desktop app: demo (3 minutes)
 
 You need the desktop app and a paid plan.
 

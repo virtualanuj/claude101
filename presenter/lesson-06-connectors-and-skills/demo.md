@@ -1,4 +1,4 @@
-# Lesson 6 demo: connector and skill (1 minute)
+# Way 1, web: connector and skill demo (1 minute)
 
 Choose one. Both are optional.
 

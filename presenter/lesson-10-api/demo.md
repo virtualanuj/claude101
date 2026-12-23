@@ -1,4 +1,4 @@
-# Lesson 10 demo: sort comments with the API
+# Way 8, API: demo (2 minutes)
 
 **Recommended:** show `comments.csv`, then `example-output.csv`. Nothing needs to run. The example output is the expected answer, written by hand.
 

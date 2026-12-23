@@ -1,0 +1,6 @@
+City Taxi
+Receipt no. T-556
+Date: 2026-09-10
+Station to office
+TOTAL $27.00
+Thank you!

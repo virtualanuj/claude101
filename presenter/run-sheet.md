@@ -14,8 +14,23 @@
 
 - [ ] Download a fresh copy of the ZIP
 - [ ] Open the finished dashboard and brief from Lesson 0
-- [ ] Decide which demos to run live. A paid plan is needed for Lessons 7, 8 and 9
+- [ ] Choose one live demo for Lesson 7 and one for Lesson 8, and set it up from the table below
 - [ ] Take screenshots of any live demo as a backup
+
+## Demos: what each one needs
+
+| Way | Guide | Minutes | You need | Set up first |
+|---|---|---|---|---|
+| 1. Web | [Open](lesson-04-web/demo.md) | 1–2 | Any plan | Nothing |
+| 2. Desktop | [Open](lesson-07-desktop-and-mobile/desktop/demo.md) | 3 | Paid plan, desktop app | Copy the folder |
+| 3. Mobile | [Open](lesson-07-desktop-and-mobile/mobile/demo.md) | 2 | Any plan, phone | Print the table |
+| 4. Chrome | [Open](lesson-08-inside-other-tools/chrome/demo.md) | 3 | Paid plan, extension | Open three tabs, choose the permission mode |
+| 5. Excel or Google Sheets | [Open](lesson-08-inside-other-tools/office-and-google/demo.md) | 3 | Paid plan, add-in | Install it. For Google, save as a Google Sheet |
+| 6. Slack | [Open](lesson-08-inside-other-tools/slack/demo.md) | 2 | **Team or Enterprise Claude plan**, connected by an owner | Post the sample discussion in a practice channel |
+| 7. Claude Code | [Open](lesson-09-claude-code/demo.md) | 3 | Paid plan | Copy the messy file |
+| 8. API | [Open](lesson-10-api/demo.md) | 2 | Nothing, to show the example | Nothing |
+
+Every demo has a fallback that works without the special setup.
 
 ## Ten minutes before
 
@@ -34,8 +49,8 @@
 | 0:18 | 4. Ask well | Show the screen, then exercise 1 | Exercise 1 (5 min) | Show your own two answers |
 | 0:26 | 5. Files and checking | Attach a file, then exercise 2 | Exercise 2 (4 min) | Use the answer key |
 | 0:34 | 6. Work you repeat | Four features, then exercise 3 | Exercise 3 (4 min) | Show your own dashboard |
-| 0:41 | 7. Desktop and mobile | Combine 12 files | Watch | Show the expected result |
-| 0:45 | 8. Inside other tools | Explain a formula | Watch | Attach the workbook on the web instead |
+| 0:41 | 7. Desktop and mobile | One demo: 12 files, or photo and voice | Watch | Show the expected result |
+| 0:45 | 8. Inside other tools | One demo: spreadsheet, Chrome or Slack | Watch | Attach the files on the web instead |
 | 0:49 | 9. Claude Code | Clean the messy file | Watch | Use the finished script |
 | 0:53 | 10. API | Waiter analogy, sample output | Watch | Nothing runs live |
 | 0:56 | Close | Which one when, first steps | Ask questions | |
@@ -45,6 +60,22 @@
 **Nobody needs to sign up?** Give the three minutes to exercise 1.
 
 **Phone users** should pair up with someone who has a laptop.
+
+## Longer version: every demo and exercise (2.5 hours)
+
+| Time | What | Min |
+|---|---|---|
+| 0:00 | Lessons 0 to 3, as above | 18 |
+| 0:18 | Lessons 4 to 6 with exercises 1 to 3 and the web demo | 27 |
+| 0:45 | Lesson 7 with both demos, then exercise 4 or 5 | 20 |
+| 1:05 | Break | 10 |
+| 1:15 | Lesson 8 with all three demos, then exercise 6, 7 or 8 | 30 |
+| 1:45 | Lesson 9 with demo and exercise 9 | 20 |
+| 2:05 | Lesson 10 with demo and exercise 10, part 1 | 12 |
+| 2:17 | Close and questions | 13 |
+| 2:30 | End | |
+
+In Lessons 7 and 8, let people choose the exercise that fits their work and plan. They can do the rest later.
 
 ## Questions you may get
 

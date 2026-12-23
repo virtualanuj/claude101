@@ -1,4 +1,4 @@
-# Lesson 9 demo: turn a clean-up into a tool
+# Way 7, Claude Code: demo (3 minutes)
 
 You need Claude Code and a paid plan.
 

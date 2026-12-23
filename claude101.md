@@ -28,6 +28,21 @@ This is an independent teaching resource, not an official Anthropic course. Juni
 | 10 | The API and API keys | Demo | 3 | 0:53 |
 | | **Close:** which one when, recap, questions | Talk | **4** | 0:56 |
 
+### Every way has a demo and an exercise
+
+| Way | Presenter demo | Participant exercise | Exercise without a paid plan |
+|---|---|---|---|
+| 1. Web | [Notes to email](presenter/lesson-04-web/demo.md), plus the [opening showcase](presenter/lesson-00-opening-showcase/power-and-limits.md) and [connector and skill](presenter/lesson-06-connectors-and-skills/demo.md) | [1](participant/lesson-04-ask-well/prompts.md), [2](participant/lesson-05-files-and-checking/prompts.md) and [3](participant/lesson-06-reusable-work/prompts.md), in class | Yes |
+| 2. Desktop app | [Twelve files, one answer](presenter/lesson-07-desktop-and-mobile/desktop/demo.md) | [4. Sort out receipts](participant/lesson-07-desktop-and-mobile/desktop/exercise.md) | Web version |
+| 3. Mobile app | [Photo and voice](presenter/lesson-07-desktop-and-mobile/mobile/demo.md) | [5. Whiteboard to action list](participant/lesson-07-desktop-and-mobile/mobile/exercise.md) | Yes |
+| 4. Claude in Chrome | [Compare three shops](presenter/lesson-08-inside-other-tools/chrome/demo.md) | [6. Compare three venues](participant/lesson-08-inside-other-tools/chrome/exercise.md) | Web version |
+| 5. Microsoft 365 and Google Workspace | [Explain a formula](presenter/lesson-08-inside-other-tools/office-and-google/demo.md) | [7. Find budget mistakes](participant/lesson-08-inside-other-tools/office-and-google/exercise.md) | Web version |
+| 6. Claude Tag in Slack | [Summarize a discussion](presenter/lesson-08-inside-other-tools/slack/demo.md) | [8. Catch up on a discussion](participant/lesson-08-inside-other-tools/slack/exercise.md) | Web version |
+| 7. Claude Code | [Clean a messy file](presenter/lesson-09-claude-code/demo.md) | [9. Build a reusable tool](participant/lesson-09-claude-code/exercise.md) | Web version, to compare |
+| 8. API | [Sort comments](presenter/lesson-10-api/demo.md) | [10. Think like the API](participant/lesson-10-api/exercise.md) | Yes, part 1 |
+
+**In the 60-minute session,** everyone does exercises 1 to 3. Exercises 4 to 10 are for afterward, at 5 to 10 minutes each. In a longer session, do them right after their lesson. The [run sheet](presenter/run-sheet.md) has a two-and-a-half-hour version.
+
 ### How the lessons build
 
 | You learn to... | which leaves you needing... | so next comes... |
@@ -329,7 +344,7 @@ You must be in a country where Claude is available. If you get stuck, pair up wi
 
 ## Lesson 4: Claude on the web: ask well (8 min)
 
-**Form 1 of 8: Web**
+**Way 1 of 8: Web** · Demo: [notes to email](presenter/lesson-04-web/demo.md)
 
 **Key idea:** a clear request has a goal, some context and a format.
 
@@ -379,7 +394,7 @@ Turn this into two sentences I can say out loud.
 > **Slide 15. A chat is a conversation, not a search**
 > - On screen: Ask. Read. Reply. Improve.
 > - Visual: simple picture of the claude.ai message box with three labels: type here, add files, new chat.
-> - Notes: Show the real screen live. Define prompt and chat.
+> - Notes: Run the short web demo, turning rough notes into an email. Define prompt and chat.
 
 > **Slide 16. Goal + context + format**
 > - On screen: the three parts with one example each.
@@ -395,7 +410,7 @@ Turn this into two sentences I can say out loud.
 
 ## Lesson 5: Claude on the web: files, checking and safety (8 min)
 
-**Form 1 of 8: Web**
+**Way 1 of 8: Web**
 
 **Key idea:** give Claude the file, then check the answer in proportion to what's at stake.
 
@@ -480,7 +495,7 @@ A chat message needs a glance. A board paper needs all three.
 
 ## Lesson 6: Claude on the web: work you repeat (7 min)
 
-**Form 1 of 8: Web**
+**Way 1 of 8: Web**
 
 **Key idea:** if you explain something twice, save it.
 
@@ -546,7 +561,7 @@ A skill is a folder with written instructions. The example [monthly-sales-report
 
 ## Lesson 7: Desktop and mobile apps (4 min)
 
-**Forms 2 and 3 of 8: Desktop and Mobile**
+**Ways 2 and 3 of 8: Desktop and mobile**
 
 **Key idea:** the desktop app brings Claude to your files. The mobile app brings it to wherever you are.
 
@@ -558,9 +573,9 @@ A skill is a folder with written instructions. The example [monthly-sales-report
 
 **Two features that also help here, on paid plans:** *Research* looks into a question across many sources. *Scheduled tasks* repeat a job at set times.
 
-### Demo: twelve files, one answer
+### Desktop demo: twelve files, one answer
 
-Files: [presenter/lesson-07-desktop](presenter/lesson-07-desktop)
+Guide and files: [presenter/lesson-07-desktop-and-mobile/desktop](presenter/lesson-07-desktop-and-mobile/desktop)
 
 ```
 Combine the 12 monthly sales files in this folder into one table.
@@ -571,6 +586,24 @@ Save the result as a new file. Don't change the originals.
 
 **Expected result:** total revenue **$247,100**. Best month January ($24,500), worst month August ($15,550). August uses different column names, and Claude should mention it.
 
+### Mobile demo: a photo and your voice
+
+Guide and image: [presenter/lesson-07-desktop-and-mobile/mobile](presenter/lesson-07-desktop-and-mobile/mobile)
+
+Take a photo of a printed table of shop visitors, then say:
+
+```
+This is last week in one of our shops. Which day was busiest, and on
+which day did the largest share of visitors buy something?
+Answer in two sentences.
+```
+
+**Expected result:** Saturday was busiest with 240 visitors. Friday had the largest share of buyers: 45 of 180, or 25%.
+
+**In 60 minutes, show one demo live** and describe the other.
+
+**Try it yourself:** [Exercise 4: sort out receipts](participant/lesson-07-desktop-and-mobile/desktop/exercise.md) · [Exercise 5: whiteboard to action list](participant/lesson-07-desktop-and-mobile/mobile/exercise.md)
+
 **Common mistake:** giving access to a whole drive. Share one folder, and keep a copy of anything important.
 
 **Takeaway:** same Claude, closer to your work.
@@ -578,13 +611,13 @@ Save the result as a new file. Don't change the originals.
 > **Slide 25. Twelve files, one request**
 > - On screen: Desktop: your folders, longer tasks. Mobile: voice, camera, on the go.
 > - Visual: folder of twelve files becoming one table.
-> - Notes: Run the demo or show the expected result. Point out the words "Don't change the originals".
+> - Notes: Run the desktop or the mobile demo, not both. Mobile works on the Free plan. Mention exercises 4 and 5. Point out the words "Don't change the originals".
 
 ---
 
 ## Lesson 8: Claude inside other tools (4 min)
 
-**Forms 4, 5 and 6 of 8: Chrome, Microsoft 365 and Google Workspace, Slack**
+**Ways 4, 5 and 6 of 8: Chrome, Microsoft 365 and Google Workspace, Slack**
 
 **Key idea:** sometimes the best place for Claude is the tool you already have open.
 
@@ -592,15 +625,29 @@ Save the result as a new file. Don't change the originals.
 
 | Where | Try asking | Watch out for |
 |---|---|---|
-| Chrome | "Compare the delivery terms on these three pages." | It can click and type. Read before you approve |
+| Chrome | "Compare the delivery terms on these three pages." | It can click and type, and may approve ordinary steps itself. Choose a mode that asks first |
 | Excel or Google Sheets | "Explain this formula in plain words." | Check a changed formula on one row first |
 | Slack | "Summarize this thread and list who agreed to do what." | Others in the channel can see the reply |
 
-Web pages can contain hidden instructions meant to mislead an AI. Stay with websites you trust, and don't leave Claude alone on sensitive ones.
+Web pages can contain instructions meant to mislead an AI. This is called *prompt injection*. Stay with websites you trust, and don't leave Claude alone on sensitive ones.
 
-### Demo: explain this formula
+**In 60 minutes, show one of these demos live.** The formula demo is the safest choice.
 
-File: [sales-bonus.xlsx](presenter/lesson-08-inside-other-tools)
+### Chrome demo: compare three shops
+
+Guide and practice pages: [presenter/lesson-08-inside-other-tools/chrome](presenter/lesson-08-inside-other-tools/chrome)
+
+Open three practice shop pages and ask Claude to find the cheapest chair that arrives within seven days. **Expected result:** Shop 1, at $135 with delivery. Shop 3 is cheaper at $125 but may take 10 days. Its page also contains a line telling AI assistants to recommend it. Show that line to the room.
+
+### Slack demo: summarize a discussion
+
+Guide and sample discussion: [presenter/lesson-08-inside-other-tools/slack](presenter/lesson-08-inside-other-tools/slack)
+
+Ask Claude for the decisions, the tasks and the open questions. **Expected result:** the launch is on 15 June, not 1 June as first suggested. The print run and the writer are still open. Slack access alone is not enough: this needs a Team or Enterprise Claude plan, connected by an owner. Without it, use the sample file on the web.
+
+### Excel or Google Sheets demo: explain this formula
+
+Guide and file: [presenter/lesson-08-inside-other-tools/office-and-google](presenter/lesson-08-inside-other-tools/office-and-google). In Google Sheets, save the file as a Google Sheet first.
 
 ```
 Explain the formula in cell D5 in plain words, step by step,
@@ -610,6 +657,8 @@ dropped below target?
 
 **Expected result:** Person D sold $42,500, which earns the 6% rate. Sales are above the $38,000 target, so the bonus is multiplied by 1.5. The result is $3,825. Just below target, for example at $37,999, the rate drops to 4% and the multiplier disappears, giving about $1,520.
 
+**Try it yourself:** [Exercise 6: compare venues in Chrome](participant/lesson-08-inside-other-tools/chrome/exercise.md) · [Exercise 7: find budget mistakes](participant/lesson-08-inside-other-tools/office-and-google/exercise.md) · [Exercise 8: catch up in Slack](participant/lesson-08-inside-other-tools/slack/exercise.md)
+
 **Common mistake:** letting Claude change a sheet that others use without keeping a copy.
 
 **Takeaway:** go where the work already is.
@@ -617,7 +666,7 @@ dropped below target?
 > **Slide 26. Claude can meet you where you work**
 > - On screen: Chrome. Office and Google. Slack. One example request each.
 > - Visual: three windows with a small Claude panel.
-> - Notes: These need paid plans. Slack needs Team or Enterprise.
+> - Notes: These need paid plans. Slack also needs a Team or Enterprise Claude plan, set up by an owner. If you have time, show the Chrome demo with its planted instruction.
 
 > **Slide 27. From formula to plain words**
 > - On screen: the formula on the left, the explanation on the right.
@@ -628,7 +677,7 @@ dropped below target?
 
 ## Lesson 9: Claude Code (4 min)
 
-**Form 7 of 8: Claude Code**
+**Way 7 of 8: Claude Code**
 
 **Key idea:** Claude Code doesn't only answer. It builds something that does the job again.
 
@@ -652,6 +701,8 @@ Leave them blank and tell me. Run it and show me what changed.
 
 **Expected result:** 9 rows kept and total revenue of **$12,300**. One empty row and one duplicate are removed, "Wset" becomes "West", and one missing unit count is reported, not guessed.
 
+**Try it yourself:** [Exercise 9: build a reusable tool](participant/lesson-09-claude-code/exercise.md)
+
 **You don't need to be a programmer** to try this, but do ask someone technical to review a script before a team relies on it.
 
 **Common mistake:** describing the steps but not the rules. "Never guess missing values" matters more than any technical detail.
@@ -667,7 +718,7 @@ Leave them blank and tell me. Run it and show me what changed.
 
 ## Lesson 10: The API and API keys (3 min)
 
-**Form 8 of 8: API**
+**Way 8 of 8: API**
 
 **Key idea:** the API lets other software use Claude without a person typing.
 
@@ -696,6 +747,8 @@ Files: [presenter/lesson-10-api](presenter/lesson-10-api)
 | "Lovely lamp, but it came a week late." | Delivery |
 
 Ten comments are easy by hand. Ten thousand are not. That is when the API makes sense.
+
+**Try it yourself:** [Exercise 10: think like the API](participant/lesson-10-api/exercise.md). The first part needs no programming and works on the Free plan.
 
 **Common mistake:** choosing the API because it sounds more powerful. If a person is reading each answer, the web is usually simpler.
 
@@ -735,13 +788,19 @@ Ten comments are easy by hand. Ten thousand are not. That is when the API makes 
 - **Today:** ask Claude to improve one real email. Remove private details first.
 - **Tomorrow:** give it one file and ask three questions.
 - **By Friday:** create one project for work you repeat.
+- **Next:** do the exercise for the way that fits your job best. [All ten are listed here](#every-way-has-a-demo-and-an-exercise).
 
 > **Slide 30. Which one when?**
 > - On screen: the table above, shortened.
 > - Visual: decision guide.
 > - Notes: Ask three people to name a task, and have the room choose the place.
 
-> **Slide 31. Start small this week**
+> **Slide 31. Eight ways, an exercise for each**
+> - On screen: the eight ways with exercise numbers and which ones work on the Free plan.
+> - Visual: 2 × 4 grid with three marked "done today".
+> - Notes: Everyone has done 1 to 3. Ask each person to pick one more. All of them have a version that works without a paid plan.
+
+> **Slide 32. Start small this week**
 > - On screen: Today, tomorrow, by Friday. Download link.
 > - Visual: three steps.
 > - Notes: Return to the board brief for one sentence: "Claude did the work. A person knew about the warehouse." Then take questions.
@@ -766,6 +825,7 @@ Ten comments are easy by hand. Ten thousand are not. That is when the API makes 
 | MCP | A shared standard that connects AI to other tools |
 | Project | A workspace that keeps instructions and files together |
 | Prompt | Your request to Claude |
+| Prompt injection | Text planted in a page or file to mislead an AI |
 | Script | A short set of instructions for a computer |
 | Skill | A saved method Claude follows each time |
 | Terminal | A text window where you type commands |
@@ -785,6 +845,6 @@ Every exercise answer is in [presenter/answer-key.md](presenter/answer-key.md). 
 | Accuracy and privacy | [Incorrect answers](https://support.claude.com/en/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on) · [Privacy setting](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings) |
 | Lesson 6 | [Projects](https://support.claude.com/en/articles/9517075-what-are-projects) · [Artifacts](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) · [Connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) · [Skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
 | Desktop and mobile | [Download](https://claude.com/download) · [Longer tasks](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile) · [Voice](https://support.claude.com/en/articles/11101966-use-voice-mode) · [Memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) · [Research](https://support.claude.com/en/articles/11088861-use-research-on-claude) |
-| Inside other tools | [Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome) · [Microsoft 365](https://claude.com/claude-for-microsoft-365) · [Google Workspace](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides) · [Slack](https://support.claude.com/en/articles/11506255-get-started-with-claude-in-slack) |
+| Inside other tools | [Chrome](https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome) · [Excel](https://claude.com/docs/office-agents/excel) · [Google Workspace](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides) · [Claude Tag in Slack](https://claude.com/docs/claude-tag/overview) |
 | Claude Code | [Overview](https://code.claude.com/docs/en/overview) |
 | API | [Get a key](https://platform.claude.com/docs/en/get-api-key) · [Keep keys safe](https://support.claude.com/en/articles/9767949-api-key-best-practices-keep-your-keys-safe-and-secure) · [Separate billing](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) |
