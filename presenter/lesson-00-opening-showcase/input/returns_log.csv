@@ -1,0 +1,153 @@
+Month,Region,Product,Units Returned,Refund Amount,Reason
+2026-04,North,Chairs,3,360,Changed mind
+2026-04,North,Chairs,2,240,Damaged on arrival
+2026-04,North,Rugs,1,150,Changed mind
+2026-04,North,Rugs,1,150,Damaged on arrival
+2026-04,North,Lamps,3,180,Changed mind
+2026-04,North,Lamps,3,180,Damaged on arrival
+2026-04,North,Shelves,2,180,Changed mind
+2026-04,North,Shelves,1,90,Damaged on arrival
+2026-04,South,Chairs,2,240,Changed mind
+2026-04,South,Chairs,2,240,Damaged on arrival
+2026-04,South,Rugs,1,150,Changed mind
+2026-04,South,Rugs,1,150,Damaged on arrival
+2026-04,South,Lamps,3,180,Changed mind
+2026-04,South,Lamps,2,120,Damaged on arrival
+2026-04,South,Shelves,1,90,Changed mind
+2026-04,South,Shelves,1,90,Damaged on arrival
+2026-04,West,Chairs,3,360,Changed mind
+2026-04,West,Chairs,2,240,Damaged on arrival
+2026-04,West,Rugs,2,300,Changed mind
+2026-04,West,Rugs,1,150,Damaged on arrival
+2026-04,West,Lamps,3,180,Changed mind
+2026-04,West,Lamps,3,180,Damaged on arrival
+2026-04,West,Shelves,2,180,Changed mind
+2026-04,West,Shelves,2,180,Damaged on arrival
+2026-05,North,Chairs,3,360,Changed mind
+2026-05,North,Chairs,2,240,Damaged on arrival
+2026-05,North,Rugs,2,300,Changed mind
+2026-05,North,Rugs,1,150,Damaged on arrival
+2026-05,North,Lamps,3,180,Changed mind
+2026-05,North,Lamps,3,180,Damaged on arrival
+2026-05,North,Shelves,2,180,Changed mind
+2026-05,North,Shelves,1,90,Damaged on arrival
+2026-05,South,Chairs,2,240,Changed mind
+2026-05,South,Chairs,2,240,Damaged on arrival
+2026-05,South,Rugs,1,150,Changed mind
+2026-05,South,Rugs,1,150,Damaged on arrival
+2026-05,South,Lamps,3,180,Changed mind
+2026-05,South,Lamps,2,120,Damaged on arrival
+2026-05,South,Shelves,1,90,Changed mind
+2026-05,South,Shelves,1,90,Damaged on arrival
+2026-05,West,Chairs,3,360,Changed mind
+2026-05,West,Chairs,2,240,Damaged on arrival
+2026-05,West,Rugs,2,300,Changed mind
+2026-05,West,Rugs,1,150,Damaged on arrival
+2026-05,West,Lamps,4,240,Changed mind
+2026-05,West,Lamps,3,180,Damaged on arrival
+2026-05,West,Shelves,2,180,Changed mind
+2026-05,West,Shelves,2,180,Damaged on arrival
+2026-06,North,Chairs,3,360,Changed mind
+2026-06,North,Chairs,2,240,Damaged on arrival
+2026-06,North,Rugs,1,150,Changed mind
+2026-06,North,Rugs,1,150,Damaged on arrival
+2026-06,North,Lamps,3,180,Changed mind
+2026-06,North,Lamps,3,180,Damaged on arrival
+2026-06,North,Shelves,2,180,Changed mind
+2026-06,North,Shelves,1,90,Damaged on arrival
+2026-06,South,Chairs,2,240,Changed mind
+2026-06,South,Chairs,2,240,Damaged on arrival
+2026-06,South,Rugs,1,150,Changed mind
+2026-06,South,Rugs,1,150,Damaged on arrival
+2026-06,South,Lamps,3,180,Changed mind
+2026-06,South,Lamps,2,120,Damaged on arrival
+2026-06,South,Shelves,1,90,Changed mind
+2026-06,South,Shelves,1,90,Damaged on arrival
+2026-06,West,Chairs,3,360,Changed mind
+2026-06,West,Chairs,2,240,Damaged on arrival
+2026-06,West,Rugs,2,300,Changed mind
+2026-06,West,Rugs,1,150,Damaged on arrival
+2026-06,West,Lamps,4,240,Changed mind
+2026-06,West,Lamps,3,180,Damaged on arrival
+2026-06,West,Shelves,2,180,Changed mind
+2026-06,West,Shelves,2,180,Damaged on arrival
+2026-07,North,Chairs,2,264,Changed mind
+2026-07,North,Chairs,2,264,Damaged on arrival
+2026-07,North,Rugs,2,300,Changed mind
+2026-07,North,Rugs,1,150,Damaged on arrival
+2026-07,North,Lamps,3,180,Changed mind
+2026-07,North,Lamps,3,180,Damaged on arrival
+2026-07,North,Shelves,2,180,Changed mind
+2026-07,North,Shelves,1,90,Damaged on arrival
+2026-07,South,Chairs,2,264,Changed mind
+2026-07,South,Chairs,2,264,Damaged on arrival
+2026-07,South,Rugs,1,150,Changed mind
+2026-07,South,Rugs,1,150,Damaged on arrival
+2026-07,South,Lamps,3,180,Changed mind
+2026-07,South,Lamps,2,120,Damaged on arrival
+2026-07,South,Shelves,1,90,Changed mind
+2026-07,South,Shelves,1,90,Damaged on arrival
+2026-07,West,Chairs,3,396,Changed mind
+2026-07,West,Chairs,2,264,Damaged on arrival
+2026-07,West,Rugs,2,300,Changed mind
+2026-07,West,Rugs,1,150,Damaged on arrival
+2026-07,West,Lamps,4,240,Changed mind
+2026-07,West,Lamps,3,180,Damaged on arrival
+2026-07,West,Shelves,2,180,Changed mind
+2026-07,West,Shelves,2,180,Damaged on arrival
+2026-08,North,Chairs,2,264,Changed mind
+2026-08,North,Chairs,2,264,Damaged on arrival
+2026-08,North,Rugs,2,300,Changed mind
+2026-08,North,Rugs,1,150,Damaged on arrival
+2026-08,North,Lamps,3,180,Changed mind
+2026-08,North,Lamps,3,180,Damaged on arrival
+2026-08,North,Shelves,2,180,Changed mind
+2026-08,North,Shelves,1,90,Damaged on arrival
+2026-08,South,Chairs,2,264,Changed mind
+2026-08,South,Chairs,2,264,Damaged on arrival
+2026-08,South,Rugs,1,150,Changed mind
+2026-08,South,Rugs,1,150,Damaged on arrival
+2026-08,South,Lamps,3,180,Changed mind
+2026-08,South,Lamps,2,120,Damaged on arrival
+2026-08,South,Shelves,1,90,Changed mind
+2026-08,South,Shelves,1,90,Damaged on arrival
+2026-08,West,Chairs,2,264,Changed mind
+2026-08,West,Chairs,2,264,Damaged on arrival
+2026-08,West,Chairs,35,4620,Arrived too late
+2026-08,West,Rugs,2,300,Changed mind
+2026-08,West,Rugs,1,150,Damaged on arrival
+2026-08,West,Rugs,24,3600,Arrived too late
+2026-08,West,Lamps,4,240,Changed mind
+2026-08,West,Lamps,3,180,Damaged on arrival
+2026-08,West,Lamps,52,3120,Arrived too late
+2026-08,West,Shelves,2,180,Changed mind
+2026-08,West,Shelves,2,180,Damaged on arrival
+2026-08,West,Shelves,28,2520,Arrived too late
+2026-09,North,Chairs,2,264,Changed mind
+2026-09,North,Chairs,2,264,Damaged on arrival
+2026-09,North,Rugs,2,300,Changed mind
+2026-09,North,Rugs,1,150,Damaged on arrival
+2026-09,North,Lamps,3,180,Changed mind
+2026-09,North,Lamps,3,180,Damaged on arrival
+2026-09,North,Shelves,2,180,Changed mind
+2026-09,North,Shelves,1,90,Damaged on arrival
+2026-09,South,Chairs,2,264,Changed mind
+2026-09,South,Chairs,2,264,Damaged on arrival
+2026-09,South,Rugs,1,150,Changed mind
+2026-09,South,Rugs,1,150,Damaged on arrival
+2026-09,South,Lamps,3,180,Changed mind
+2026-09,South,Lamps,2,120,Damaged on arrival
+2026-09,South,Shelves,1,90,Changed mind
+2026-09,South,Shelves,1,90,Damaged on arrival
+2026-09,West,Chairs,2,264,Changed mind
+2026-09,West,Chairs,2,264,Damaged on arrival
+2026-09,West,Chairs,39,5148,Arrived too late
+2026-09,West,Rugs,2,300,Changed mind
+2026-09,West,Rugs,1,150,Damaged on arrival
+2026-09,West,Rugs,27,4050,Arrived too late
+2026-09,West,Lamps,4,240,Changed mind
+2026-09,West,Lamps,3,180,Damaged on arrival
+2026-09,West,Lamps,58,3480,Arrived too late
+2026-09,West,Shelves,2,180,Changed mind
+2026-09,West,Shelves,2,180,Damaged on arrival
+2026-09,West,Shelves,30,2700,Arrived too late
